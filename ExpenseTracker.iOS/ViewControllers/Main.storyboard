@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Transactions-->
+        <scene sceneID="ajz-A8-MZ5">
+            <objects>
+                <tableViewController storyboardIdentifier="TransactionsViewController" title="Transactions" id="70v-6E-FBZ" customClass="TransactionsViewController" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="insetGrouped" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" id="O39-Ad-MY8">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="TransactionTableViewCell" id="8Qv-Zf-dNi" customClass="TransactionTableViewCell">
+                                <rect key="frame" x="20" y="55.333332061767578" width="353" height="71.333335876464844"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="8Qv-Zf-dNi" id="BU6-rO-x5c">
+                                    <rect key="frame" x="0.0" y="0.0" width="322.66666666666669" height="71.333335876464844"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" text="Salary" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kg6-aH-Pqr" userLabel="Category Label">
+                                            <rect key="frame" x="20.000000000000004" y="10.999999999999998" width="54.333333333333343" height="24.333333333333329"/>
+                                            <fontDescription key="fontDescription" style="UICTFontTextStyleTitle3"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="14:30" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ij2-Qn-ijr" userLabel="Date Label">
+                                            <rect key="frame" x="20" y="39.333333333333336" width="43" height="21"/>
+                                            <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                            <color key="textColor" systemColor="secondaryLabelColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="£100" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3B8-7a-S7D" userLabel="Amount Label">
+                                            <rect key="frame" x="264.66666666666669" y="11.000000000000004" width="50" height="49.333333333333343"/>
+                                            <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                            <color key="textColor" systemColor="systemGreenColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstItem="Ij2-Qn-ijr" firstAttribute="leading" secondItem="BU6-rO-x5c" secondAttribute="leadingMargin" id="29S-W4-w4y"/>
+                                        <constraint firstItem="kg6-aH-Pqr" firstAttribute="top" secondItem="BU6-rO-x5c" secondAttribute="topMargin" id="8le-SL-Wlp"/>
+                                        <constraint firstAttribute="bottomMargin" secondItem="Ij2-Qn-ijr" secondAttribute="bottom" id="OtA-bW-jOX"/>
+                                        <constraint firstItem="kg6-aH-Pqr" firstAttribute="leading" secondItem="BU6-rO-x5c" secondAttribute="leadingMargin" id="lZ1-Ih-Tuu"/>
+                                        <constraint firstItem="Ij2-Qn-ijr" firstAttribute="top" secondItem="kg6-aH-Pqr" secondAttribute="bottom" constant="4" id="nyL-4e-sHI"/>
+                                        <constraint firstAttribute="trailingMargin" secondItem="3B8-7a-S7D" secondAttribute="trailing" id="t4S-tb-hcw"/>
+                                        <constraint firstAttribute="bottomMargin" secondItem="3B8-7a-S7D" secondAttribute="bottom" id="vvp-vm-H4B"/>
+                                        <constraint firstItem="3B8-7a-S7D" firstAttribute="top" secondItem="BU6-rO-x5c" secondAttribute="topMargin" id="zKx-HQ-5Lo"/>
+                                    </constraints>
+                                </tableViewCellContentView>
+                                <connections>
+                                    <outlet property="_amountLabel" destination="3B8-7a-S7D" id="3Pk-1r-s5n"/>
+                                    <outlet property="_categoryLabel" destination="kg6-aH-Pqr" id="ED1-tV-e81"/>
+                                    <outlet property="_dateLabel" destination="Ij2-Qn-ijr" id="XNR-UW-9a6"/>
+                                </connections>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="70v-6E-FBZ" id="rRD-qv-v5P"/>
+                            <outlet property="delegate" destination="70v-6E-FBZ" id="dX9-Xu-TDb"/>
+                        </connections>
+                    </tableView>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="pH9-Db-bdm" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-215" y="-140"/>
+        </scene>
+        <!--Transaction-->
+        <scene sceneID="EYa-jT-fF8">
+            <objects>
+                <tableViewController storyboardIdentifier="TransactionViewController" title="Transaction" id="6rD-5K-ndB" customClass="TransactionViewController" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="static" style="insetGrouped" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" id="vnj-Cz-hNG">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                        <sections>
+                            <tableViewSection id="qGs-vX-QXo">
+                                <cells>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" id="Joq-BE-2wx" userLabel="Amount Editor" customClass="EditableInputCell">
+                                        <rect key="frame" x="20" y="18" width="353" height="43.666667938232422"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Joq-BE-2wx" id="jIw-cX-cvu">
+                                            <rect key="frame" x="0.0" y="0.0" width="353" height="43.666667938232422"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="£0.00" textAlignment="right" minimumFontSize="17" id="GdO-lB-ACB" userLabel="Amount Input">
+                                                    <rect key="frame" x="20" y="4" width="313" height="34"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <textInputTraits key="textInputTraits" keyboardType="decimalPad"/>
+                                                </textField>
+                                                <label opaque="NO" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Amount" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="Cay-Kx-pH9">
+                                                    <rect key="frame" x="19" y="11.999996185302734" width="59.999999999990678" height="20.333333333335759"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" alpha="0.69999998807907104" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="£100" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="5Nu-Gn-END">
+                                                    <rect key="frame" x="163" y="12" width="170" height="21"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <color key="textColor" systemColor="systemGreenColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="Info" destination="5Nu-Gn-END" id="6rA-Db-k40"/>
+                                            <outlet property="Input" destination="GdO-lB-ACB" id="6rA-Db-k4L"/>
+                                        </connections>
+                                    </tableViewCell>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" id="jCw-qg-Uut" userLabel="Category Editor" customClass="EditableInputCell">
+                                        <rect key="frame" x="20" y="61.666667938232422" width="353" height="43.666667938232422"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="jCw-qg-Uut" id="NeB-cS-mcY">
+                                            <rect key="frame" x="0.0" y="0.0" width="353" height="43.666667938232422"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="Salary" textAlignment="right" minimumFontSize="17" id="fUG-bl-zlv" userLabel="Category Input">
+                                                    <rect key="frame" x="20" y="4" width="313" height="34"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <textInputTraits key="textInputTraits"/>
+                                                </textField>
+                                                <label opaque="NO" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Category" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="iwP-sl-g4Z">
+                                                    <rect key="frame" x="19" y="11.333328247070312" width="70.999999999999943" height="21"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" alpha="0.69999998807907104" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Salary" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="fiJ-71-M2v">
+                                                    <rect key="frame" x="163" y="12" width="170" height="20"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="Info" destination="fiJ-71-M2v" id="6rA-Db-k12"/>
+                                            <outlet property="Input" destination="fUG-bl-zlv" id="6rA-Db-k11"/>
+                                        </connections>
+                                    </tableViewCell>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" id="hoe-BE-G9T" userLabel="Date Editor" customClass="EditableInputCell">
+                                        <rect key="frame" x="20" y="105.33333587646484" width="353" height="43.666667938232422"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="hoe-BE-G9T" id="PFo-Pd-ESw">
+                                            <rect key="frame" x="0.0" y="0.0" width="353" height="43.666667938232422"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" textAlignment="right" minimumFontSize="17" id="vnZ-Ka-i4k" userLabel="Date Input">
+                                                    <rect key="frame" x="20" y="4" width="313" height="34"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <textInputTraits key="textInputTraits"/>
+                                                </textField>
+                                                <label opaque="NO" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Date" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="wAp-Em-NcS">
+                                                    <rect key="frame" x="19.999999999999886" y="12.150516557476351" width="36" height="21"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" alpha="0.69999998807907104" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="14:30" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="cVi-0Y-jme">
+                                                    <rect key="frame" x="163" y="13" width="170" height="20"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
+                                                    <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="Info" destination="cVi-0Y-jme" id="6rA-Db-k22"/>
+                                            <outlet property="Input" destination="vnZ-Ka-i4k" id="6rA-Db-k21"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </cells>
+                            </tableViewSection>
+                        </sections>
+                        <connections>
+                            <outlet property="dataSource" destination="6rD-5K-ndB" id="Ay6-np-46W"/>
+                            <outlet property="delegate" destination="6rD-5K-ndB" id="D38-3w-Snf"/>
+                        </connections>
+                    </tableView>
+                    <connections>
+                        <outlet property="_editAmountTableViewCell" destination="Joq-BE-2wx" id="E8A-7L-v51"/>
+                        <outlet property="_editCategoryTableViewCell" destination="jCw-qg-Uut" id="E8A-7L-v52"/>
+                        <outlet property="_editDateTableViewCell" destination="hoe-BE-G9T" id="E8A-7L-v53"/>
+                        <outlet property="_editTransactionType" destination="piS-yV-9U7" id="E8A-7L-v49"/>
+                        <outlet property="_editTransactionTypeView" destination="3lH-bH-BdZ" id="E8A-7L-v48"/>
+                    </connections>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="yzO-YL-Nx7" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <view hidden="YES" contentMode="scaleToFill" id="3lH-bH-BdZ" userLabel="Transaction Type Selector View">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="44"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <subviews>
+                        <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="piS-yV-9U7">
+                            <rect key="frame" x="20" y="6.6666666666666679" width="353" height="32"/>
+                            <rect key="contentStretch" x="1" y="0.0" width="1" height="1"/>
+                            <segments>
+                                <segment title="Income"/>
+                                <segment title="Expense"/>
+                            </segments>
+                        </segmentedControl>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="ray-MC-TVR"/>
+                    <constraints>
+                        <constraint firstItem="piS-yV-9U7" firstAttribute="leading" secondItem="ray-MC-TVR" secondAttribute="leading" constant="20" id="239-Qs-fZg"/>
+                        <constraint firstItem="piS-yV-9U7" firstAttribute="centerY" secondItem="3lH-bH-BdZ" secondAttribute="centerY" id="2K7-Ch-ORu"/>
+                        <constraint firstItem="ray-MC-TVR" firstAttribute="trailing" secondItem="piS-yV-9U7" secondAttribute="trailing" constant="20" id="bvf-7p-FLC"/>
+                    </constraints>
+                </view>
+            </objects>
+            <point key="canvasLocation" x="559.5419847328244" y="-140.14084507042253"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

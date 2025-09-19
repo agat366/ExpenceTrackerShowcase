@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0-android</TargetFramework>
+        <SupportedOSPlatformVersion>25</SupportedOSPlatformVersion>
+        <OutputType>Exe</OutputType>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <ApplicationId>com.fedandburk.expensetracker</ApplicationId>
+        <ApplicationVersion>1</ApplicationVersion>
+        <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+        <RootNamespace>ExpenseTracker.Droid</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="JetBrains.Annotations" Version="2024.3.0" />
+        <PackageReference Include="MvvmCross" Version="9.3.1" />
+        <PackageReference Include="Realm" Version="20.1.0" />
+        <PackageReference Include="Serilog" Version="4.3.0" />
+        <PackageReference Include="Serilog.Extensions.Logging" Version="9.0.2" />
+        <PackageReference Include="MvvmCross.DroidX.RecyclerView" Version="9.3.1" />
+        <PackageReference Include="MvvmCross.Plugin.Color" Version="9.3.1" />
+        <PackageReference Include="MvvmCross.DroidX.Material" Version="9.3.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\ExpenseTracker.Core\ExpenseTracker.Core.csproj" />
+    </ItemGroup>
+
+</Project>

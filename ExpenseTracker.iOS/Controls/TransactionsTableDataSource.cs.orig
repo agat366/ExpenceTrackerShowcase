@@ -1,0 +1,81 @@
+﻿using ExpenseTracker.Core.ViewModels;
+using ExpenseTracker.Core.ViewModels.Data;
+using MvvmCross.Platforms.Ios.Binding.Views;
+
+namespace ExpenseTracker.iOS.Controls;
+
+public class TransactionTableActionEventArgs<T> : EventArgs
+{
+    public T Item { get; }
+    public bool Unconditional { get; }
+
+    public TransactionTableActionEventArgs(T item, bool unconditional)
+    {
+        Item = item;
+        Unconditional = unconditional;
+    }
+}
+
+public class TransactionsTableDataSource : MvxStandardTableViewSource
+{
+<<<<<<< HEAD
+    public event EventHandler<TransactionTableActionEventArgs<TransactionModelProxy>>? OnDeleting;
+=======
+    public event EventHandler<TransactionTableActionEventArgs<TransactionModelProxy>>? OnEditing;
+>>>>>>> transaction-editing-functionality
+
+    public TransactionsTableDataSource(UITableView tableView, NSString cellIdentifier)
+        : base(tableView, cellIdentifier) { }
+
+<<<<<<< HEAD
+    public override UISwipeActionsConfiguration? GetTrailingSwipeActionsConfiguration(
+=======
+    public override UISwipeActionsConfiguration GetLeadingSwipeActionsConfiguration(
+>>>>>>> transaction-editing-functionality
+        UITableView tableView,
+        NSIndexPath indexPath
+    )
+    {
+<<<<<<< HEAD
+        // delete request on swap to the left
+        var deleteAction = UIContextualAction.FromContextualActionStyle(
+            UIContextualActionStyle.Destructive,
+            "Delete",
+            (action, view, completionHandler) =>
+            {
+                var dataItem = GetItemAt(indexPath) as TransactionModelProxy;
+                if (dataItem == null)
+                    throw new FormatException(
+                        $"Row item of unexpected format. {nameof(TransactionModelProxy)} expected."
+                    );
+
+                OnDeleting?.Invoke(
+=======
+        // fast switching to editing on swap to the right
+        var editAction = UIContextualAction.FromContextualActionStyle(
+            UIContextualActionStyle.Normal,
+            "Edit",
+            (action, view, completionHandler) =>
+            {
+                var dataItem = (TransactionModelProxy)GetItemAt(indexPath);
+
+                OnEditing?.Invoke(
+>>>>>>> transaction-editing-functionality
+                    this,
+                    new TransactionTableActionEventArgs<TransactionModelProxy>(dataItem, false)
+                );
+                completionHandler(true);
+            }
+        );
+
+<<<<<<< HEAD
+        var config = UISwipeActionsConfiguration.FromActions([deleteAction]);
+=======
+        editAction.BackgroundColor = UIColor.SystemTeal;
+
+        var config = UISwipeActionsConfiguration.FromActions([editAction]);
+>>>>>>> transaction-editing-functionality
+        config.PerformsFirstActionWithFullSwipe = true;
+        return config;
+    }
+}

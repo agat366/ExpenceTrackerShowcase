@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="MyActivityTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+    <!-- Toolbar background -->
+    <item name="colorPrimary">#6200EE</item>
+    <!-- Status bar -->
+    <item name="colorPrimaryDark">#3700B3</item>
+    <!-- Toolbar text/icon color -->
+    <item name="colorOnPrimary">#FFFFFF</item>
+    <item name="colorSecondary">#b7a0f3</item>
+  </style>
+</resources>

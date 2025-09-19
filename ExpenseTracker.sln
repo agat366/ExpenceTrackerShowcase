@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Core", "ExpenseTracker.Core\ExpenseTracker.Core.csproj", "{B9B43D70-C4E7-4615-A325-C96DF24A5BDE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.iOS", "ExpenseTracker.iOS\ExpenseTracker.iOS.csproj", "{B172BD64-2F1B-4D52-9AD9-9801B694E869}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Droid", "ExpenseTracker.Droid\ExpenseTracker.Droid.csproj", "{7D1A4689-F0DD-4E72-BAB6-F653FAF3C03F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9B43D70-C4E7-4615-A325-C96DF24A5BDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9B43D70-C4E7-4615-A325-C96DF24A5BDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9B43D70-C4E7-4615-A325-C96DF24A5BDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9B43D70-C4E7-4615-A325-C96DF24A5BDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B172BD64-2F1B-4D52-9AD9-9801B694E869}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B172BD64-2F1B-4D52-9AD9-9801B694E869}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B172BD64-2F1B-4D52-9AD9-9801B694E869}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{B172BD64-2F1B-4D52-9AD9-9801B694E869}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B172BD64-2F1B-4D52-9AD9-9801B694E869}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D1A4689-F0DD-4E72-BAB6-F653FAF3C03F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D1A4689-F0DD-4E72-BAB6-F653FAF3C03F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D1A4689-F0DD-4E72-BAB6-F653FAF3C03F}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{7D1A4689-F0DD-4E72-BAB6-F653FAF3C03F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D1A4689-F0DD-4E72-BAB6-F653FAF3C03F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

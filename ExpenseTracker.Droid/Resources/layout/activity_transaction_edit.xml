@@ -1,0 +1,106 @@
+<LinearLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:orientation="vertical"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+>
+  <!-- in general, it's just an editable version of activity_transaction view -->
+  <androidx.appcompat.widget.Toolbar
+    android:id="@+id/transactionToolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="?attr/colorPrimary"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+  >
+    <Button
+      android:id="@+id/editButton"
+      android:layout_width="wrap_content"
+      android:layout_height="match_parent"
+      android:text="Save"
+      android:layout_gravity="end|center_vertical"
+      android:background="?attr/selectableItemBackgroundBorderless"
+      app:MvxBind="Click SaveCommand"
+    />
+  </androidx.appcompat.widget.Toolbar>
+  <LinearLayout
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+  >
+    <com.google.android.material.button.MaterialButtonToggleGroup
+      android:id="@+id/transactionType"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginBottom="8dp"
+      android:visibility="gone"
+      app:MvxBind="Visible And(IsNew, IsEditing)"
+    >
+      <com.google.android.material.button.MaterialButton
+        android:id="@+id/option1"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Income"
+        android:checkable="true"
+        app:MvxBind="Checked Transaction.Type, Converter=IntToChecked, ConverterParameter=0, Mode=TwoWay"
+      />
+      <com.google.android.material.button.MaterialButton
+        android:id="@+id/option2"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Expense"
+        android:checkable="true"
+        app:MvxBind="Checked Transaction.Type, Converter=IntToChecked, ConverterParameter=1, Mode=TwoWay"
+      />
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+    <com.google.android.material.textfield.TextInputLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginBottom="8dp"
+      android:hint="Amount"
+    >
+      <com.google.android.material.textfield.TextInputEditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:MvxBind="Text Transaction.Amount, Converter=Decimal, Mode=TwoWay; TextColor Transaction.Type, Converter=TransactionTypeToColor"
+        android:hint="$0.00"
+        android:inputType="numberDecimal"
+      />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginBottom="8dp"
+      android:hint="Category"
+    >
+      <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/transactionEditCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:MvxBind="Text Transaction.Category, Mode=TwoWay"
+        tools:text="Salary"
+      />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginBottom="8dp"
+      android:hint="Date"
+    >
+      <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/transactionEditDate"
+        android:focusable="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:MvxBind="Text Transaction.Date, Mode=TwoWay, Converter=DateTimeToString"
+        tools:text="14:30"
+      />
+    </com.google.android.material.textfield.TextInputLayout>
+  </LinearLayout>
+</LinearLayout>
